@@ -1,2 +1,2 @@
 # hello-world
-This repository is for practicing the Github Flow.
+Hi, I'm a student at Blue Ridge Community College and plan to become a software engineer!
